@@ -1,0 +1,14 @@
+{
+  "name": "growth-os",
+  "version": "1.0.0",
+  "description": "Growth OS web development evaluation project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}

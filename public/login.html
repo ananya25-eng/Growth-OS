@@ -1,0 +1,126 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Growth OS</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <main class="login-layout">
+
+        <section class="login-left">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">G</span>
+                Growth OS
+            </a>
+
+            <div class="left-content">
+                <span class="eyebrow">A LITTLE BETTER EVERY DAY</span>
+
+                <h1>Your growth.<br>
+                    Your pace.<br>
+                    <span>Your journey.</span>
+                </h1>
+
+                <p>
+                    Build habits that last, work towards your goals,
+                    and create a life that reflects who you want to be.
+                </p>
+
+                <div class="left-bottom">
+                    <div class="avatar-stack">
+                        <span>M</span>
+                        <span>A</span>
+                        <span>R</span>
+                    </div>
+                    <p>Made for people who want to grow.</p>
+                </div>
+            </div>
+
+            <div class="left-footer">
+                <span>© 2026 Growth OS</span>
+                <span>Progress over perfection.</span>
+            </div>
+        </section>
+
+        <section class="login-right">
+            <div class="mobile-logo">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">G</span>
+                    Growth OS
+                </a>
+            </div>
+
+            <div class="login-card">
+                <span class="welcome-label">WELCOME BACK</span>
+                <h2>Let's get you in.</h2>
+                <p class="login-description">
+                    Enter your details to continue your growth journey.
+                </p>
+
+                <form id="loginForm" novalidate>
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                        <small class="field-error" id="emailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="password-heading">
+                            <label for="password">Password</label>
+                            <a href="#" class="forgot-link" id="forgotLink">Forgot password?</a>
+                        </div>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+                        <small class="field-error" id="passwordError"></small>
+                    </div>
+
+                    <label class="remember-row">
+                        <input type="checkbox" id="remember" name="remember">
+                        <span>Remember me</span>
+                    </label>
+
+                    <button type="submit" class="login-button" id="loginButton">
+                        Sign In <span>→</span>
+                    </button>
+                    <p class="form-message" id="formMessage" role="status"></p>
+                </form>
+
+                <div class="divider">
+                    <span>YOUR JOURNEY STARTS HERE</span>
+                </div>
+
+                <p class="signup-text">
+                    New to Growth OS?
+                   <a href="signup.html">Create an account</a>
+                </p>
+
+                <p class="login-note">
+                    Take it one day at a time. You've got this.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+<script src="login.js"></script>
+</body>
+</html>
+```
